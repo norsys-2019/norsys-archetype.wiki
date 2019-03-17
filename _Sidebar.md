@@ -8,9 +8,8 @@
 * [Maquettes](https://github.com/norsys-2019/norsys-archetype/wiki/FormationApi_Maquettes)
 
 **SFD Gestion réservation de salles**
-* [Diagramme de cas d'utilisation](link)
 * [Diagramme de classe](https://github.com/norsys-2019/norsys-archetype/wiki/Api_Salle_Diag-Classe)
-* [Maquettes](link)
+* [Maquettes](https://github.com/norsys-2019/norsys-archetype/wiki/Api_Salle_Maquettes)
 
 **SFD Dossier administratif**
 * [Diagramme de cas d'utilisation](link)
