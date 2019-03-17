@@ -12,6 +12,5 @@
 * [Maquettes](https://github.com/norsys-2019/norsys-archetype/wiki/Api_Salle_Maquettes)
 
 **SFD Dossier administratif**
-* [Diagramme de cas d'utilisation](link)
-* [Diagramme de classe](link)
+* [Diagramme de classe](https://github.com/norsys-2019/norsys-archetype/wiki/Api_Dossieraddministratif_classes)
 * [Maquettes](link)
