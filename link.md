@@ -1,0 +1,1 @@
+https://github.com/norsys-2019/norsys-archetype/wiki/Api_Salle_Maquettes
