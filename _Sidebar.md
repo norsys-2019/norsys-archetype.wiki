@@ -9,7 +9,7 @@
 
 **SFD Gestion réservation de salles**
 * [Diagramme de cas d'utilisation](link)
-* [Diagramme de classe](link)
+* [Diagramme de classe](https://github.com/norsys-2019/norsys-archetype/wiki/Api_Salle_Diag-Classe)
 * [Maquettes](link)
 
 **SFD Dossier administratif**
