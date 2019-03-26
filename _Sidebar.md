@@ -17,4 +17,4 @@
 
 **SFD Génération de documents**
 * [Diagramme de classe](https://github.com/norsys-2019/norsys-archetype/wiki/Api_generationdoc_classe)
-* [Maquettes]
+* [Maquettes](https://github.com/norsys-2019/norsys-archetype/wiki/Api_generationdoc_maquettes)
