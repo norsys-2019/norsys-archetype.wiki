@@ -1,5 +1,5 @@
 ## Envoyer demande
-![img](https://user-images.githubusercontent.com/48215221/54492310-4aa72e80-48bd-11e9-8d8b-9613bbdae991.png)
+![DA with additional fields](https://user-images.githubusercontent.com/48215221/55142770-4c7eb680-5135-11e9-8dc0-3074ac623c56.png)
 ## Liste de demandes d'un administrateur
 ![img](https://user-images.githubusercontent.com/48215221/54492316-5eeb2b80-48bd-11e9-8167-5a3f2e76316d.png)
 ## Liste de demandes d'un ressource
